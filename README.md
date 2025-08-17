@@ -1,0 +1,1 @@
+Basic implementation of a MCP server which provides the current weather for a given city and the current date and time
